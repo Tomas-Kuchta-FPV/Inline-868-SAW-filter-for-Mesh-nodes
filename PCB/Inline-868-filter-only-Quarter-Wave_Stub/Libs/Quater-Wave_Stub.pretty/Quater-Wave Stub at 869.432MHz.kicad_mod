@@ -1,0 +1,239 @@
+(footprint "Quater-Wave Stub at 869.432MHz"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2a74a7cb-19b7-42a4-97dd-8c80e8f30b62")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(property "Value" "Quater-Wave Stub at 869.432MHz"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b0a8af05-aa46-4ccb-9742-c2700008e028")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "066c5142-521e-4e11-8f0d-c27648a3c61a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "12b6cfff-8ce0-4928-938a-637de8a6ee5f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(net_tie_pad_groups "1,2,3")
+	(fp_rect
+		(start -2 -5.5)
+		(end -0.68 -1.68)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "829f55ad-718b-4164-8992-2d232b101d33")
+	)
+	(fp_rect
+		(start -2 -5.5)
+		(end 2 -4.82)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "7863cea0-d42d-40eb-b3ca-e7e94b461b33")
+	)
+	(fp_rect
+		(start -0.5 0.5)
+		(end 0.5 -4.82)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "43b1d927-2035-471b-ab79-49e33051031f")
+	)
+	(fp_rect
+		(start 0.68 -5.5)
+		(end 2 -1.68)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "b993dd13-4b88-41c7-8682-cea2ce2f147d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "06ee73a8-1485-4082-8d66-63981871640d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text_box "frequency: 869,432MHz\nWavelength in vacuum: 43,4814 cm\n\nMaterial CPWG\ner: 3.2\nWavelength in medium: 19,2757 cm\n1/4 WL: 4,818925 cm ~ 4,82 cm"
+		(start -16 -19.5)
+		(end 16 -7)
+		(margins 1.0025 1.0025 1.0025 1.0025)
+		(layer "Cmts.User")
+		(uuid "62ed5ef9-7a5d-44f6-a3ac-4f712e00d3f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+		(border yes)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+	)
+	(pad "1" smd custom
+		(at -1.25 0)
+		(size 1.5 1)
+		(layers "F.Cu")
+		(clearance 0.1)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives)
+		(uuid "9b79f6dc-a744-4c8c-8ea1-344bf838e4c2")
+	)
+	(pad "2" smd custom
+		(at 1.25 0)
+		(size 1.5 1)
+		(layers "F.Cu")
+		(clearance 0.1)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives)
+		(uuid "b28ad92b-ef08-4c91-ae36-b1d2288ea18a")
+	)
+	(pad "3" smd custom
+		(at -1.34 -1.18)
+		(size 1.32 1)
+		(layers "F.Cu")
+		(clearance 0.1)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives)
+		(uuid "853680bc-6f8e-4d47-9ec9-2805d719f53e")
+	)
+	(pad "3" smd custom
+		(at 0 -5.25)
+		(size 2 0.5)
+		(layers "F.Cu")
+		(clearance 0.1)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives)
+		(uuid "028cfb07-7053-4bd5-bf6e-bfd3377ba213")
+	)
+	(pad "3" smd custom
+		(at 1.34 -1.18)
+		(size 1.32 1)
+		(layers "F.Cu")
+		(clearance 0.1)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives)
+		(uuid "aaa619e7-d5f3-40dc-8442-60570c0a39d9")
+	)
+	(pad "4" smd custom
+		(at 0 1.17)
+		(size 4 0.98)
+		(layers "F.Cu")
+		(clearance 0.1)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives)
+		(uuid "10b9a287-24cd-42a2-8773-5d993e40683b")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu" "Margin")
+		(uuid "fef18d1e-18c3-44a5-ac26-3874b5f79315")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -2 -5.5) (xy 2 -5.5) (xy 2 1.5) (xy -2 1.5)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
