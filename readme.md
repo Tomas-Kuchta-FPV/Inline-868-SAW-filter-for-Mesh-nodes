@@ -18,3 +18,8 @@ This idea roze from building a router that will go into a noisy enviroment with 
 Thanks to HC for hosting so many interesting events.  
 This build is part of flavortown.  
 https://flavortown.hackclub.com/projects/19794  
+
+### Physics Lab Sidequest
+It incorporates the physics of elektromagnetic waves to make a tuned filter that only passes the right frequency at resonance and shorts other ones. Atleast this is the TLDR explanation.  
+You can see the effects on a VNA. once built.  
+Take a deeper read here: https://shop.rf.guru/pages/quarter-wave-stub-the-ultimate-lightning-arrestor-for-monoband-stations
