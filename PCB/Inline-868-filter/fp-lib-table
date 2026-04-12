@@ -1,4 +1,4 @@
 (fp_lib_table
   (version 7)
-  (lib (name "Quater-Wave_Stub")(type "KiCad")(uri "/home/tomas/GitHub-public/Inline-868-filter-for-Mesh-nodes/PCB/Inline-868-filter-with-Quarter-Wave_Stub/Quater-Wave_Stub.pretty")(options "")(descr ""))
+  (lib (name "Quater-Wave_Stub")(type "KiCad")(uri "${KIPRJMOD}/Libs/Quater-Wave_Stub.pretty")(options "")(descr ""))
 )

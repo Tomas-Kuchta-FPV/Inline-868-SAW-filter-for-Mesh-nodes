@@ -180,6 +180,209 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Quarter-Wave_Stub:QWS-869.432MHz"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 7.366 5.842 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "869.432MHz"
+				(at 0 8.636 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Quater-Wave_Stub:Quater-Wave Stub at 869.432MHz"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Quater-Wave Stub at 869.432MHz"
+				(at 0 -7.366 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "filter, Quater-Wave Stub, Mesh"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "QWS-869.432MHz_0_1"
+				(polyline
+					(pts
+						(xy -6.35 0) (xy -6.35 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -6.35 0) (xy 6.35 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 6.35)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "QWS-869.432MHz_1_1"
+				(rectangle
+					(start -6.35 6.35)
+					(end 6.35 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text "Quater-Wave Stub"
+					(at 0 7.112 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 3.81)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 -10.16 90)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 90)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 0 180)
+					(length 3.81)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "RF_Filter:B3715"
 			(pin_names
 				(hide yes)
@@ -470,111 +673,32 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GND"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
+	)
+	(text_box "Filter:\n1/4d stub"
+		(exclude_from_sim no)
+		(at 129.54 127 0)
+		(size 85.09 30.48)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
 		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 10 10)
+				(thickness 2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "42804e09-9245-4bf6-a95f-33bc04988826")
 	)
 	(text_box "Compatible filters:\nB3715\nHDF868.3A1-S6\nTST TA2244A"
 		(exclude_from_sim no)
-		(at 130.81 76.2 0)
+		(at 91.44 38.1 0)
 		(size 21.59 11.43)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -592,9 +716,87 @@
 		)
 		(uuid "46aaf016-9f2c-4cbd-b997-6ed4c2582f3f")
 	)
+	(text_box "Filter:\nSAW"
+		(exclude_from_sim no)
+		(at 129.54 50.8 0)
+		(size 85.09 30.48)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 10 10)
+				(thickness 2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "aee13044-0937-4eec-9b50-ee73ab99c760")
+	)
+	(text_box "Filter:\n1/4d stub, SAW"
+		(exclude_from_sim no)
+		(at 129.54 88.9 0)
+		(size 124.46 30.48)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 10 10)
+				(thickness 2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b127b350-0ad5-49d7-ab8c-1e3b1e7c11f0")
+	)
+	(junction
+		(at 73.66 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "435f8bc8-355b-40d5-abfc-e455558b57ce")
+	)
+	(junction
+		(at 96.52 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b919b531-1a22-425d-b1a3-6f68471fdba3")
+	)
+	(junction
+		(at 96.52 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c8b820ee-06b4-4f91-bd5f-c9f4f91f5539")
+	)
+	(junction
+		(at 96.52 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2f1262d-50f0-45b9-97ec-3f461657a136")
+	)
 	(wire
 		(pts
-			(xy 123.19 107.95) (xy 123.19 114.3)
+			(xy 83.82 76.2) (xy 96.52 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01c45d6d-dd04-4077-a381-be5cfca4c149")
+	)
+	(wire
+		(pts
+			(xy 83.82 69.85) (xy 83.82 76.2)
 		)
 		(stroke
 			(width 0)
@@ -604,7 +806,87 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 102.87) (xy 130.81 102.87)
+			(xy 119.38 107.95) (xy 119.38 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "066f36cc-30f5-4ba5-868c-d0a80a56d473")
+	)
+	(wire
+		(pts
+			(xy 96.52 114.3) (xy 119.38 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a5db7fc-237a-4a8b-8296-34fb5447434e")
+	)
+	(wire
+		(pts
+			(xy 96.52 113.03) (xy 96.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e053d67-a85a-41a2-9c24-dc64507fbda4")
+	)
+	(wire
+		(pts
+			(xy 96.52 151.13) (xy 96.52 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15571685-c70b-4bb0-83bf-a0e90e0f83d0")
+	)
+	(wire
+		(pts
+			(xy 60.96 107.95) (xy 60.96 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cc25a87-1e5d-43b2-a5d0-470e0ef8f0e2")
+	)
+	(wire
+		(pts
+			(xy 96.52 76.2) (xy 119.38 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e332d74-0602-4cc9-9da4-62bb1f352e05")
+	)
+	(wire
+		(pts
+			(xy 88.9 102.87) (xy 91.44 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "383e8bff-3e65-4e9a-a251-89714626cdb7")
+	)
+	(wire
+		(pts
+			(xy 73.66 113.03) (xy 73.66 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bd620be-14db-4e05-93a7-bde3aeb04c81")
+	)
+	(wire
+		(pts
+			(xy 88.9 64.77) (xy 91.44 64.77)
 		)
 		(stroke
 			(width 0)
@@ -614,7 +896,47 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 113.03) (xy 135.89 114.3)
+			(xy 111.76 102.87) (xy 114.3 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "520ef701-c64b-421b-bee8-84b586e41d0a")
+	)
+	(wire
+		(pts
+			(xy 83.82 152.4) (xy 96.52 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "523ee027-089c-49ad-961e-803810d89972")
+	)
+	(wire
+		(pts
+			(xy 111.76 140.97) (xy 114.3 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d2a0058-38c1-4020-bc76-ab3a6d66b8a6")
+	)
+	(wire
+		(pts
+			(xy 88.9 140.97) (xy 91.44 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f18c909-fc55-4dff-a5a6-73c98b90fd77")
+	)
+	(wire
+		(pts
+			(xy 96.52 74.93) (xy 96.52 76.2)
 		)
 		(stroke
 			(width 0)
@@ -624,7 +946,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 102.87) (xy 153.67 102.87)
+			(xy 111.76 64.77) (xy 114.3 64.77)
 		)
 		(stroke
 			(width 0)
@@ -634,7 +956,27 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 107.95) (xy 158.75 114.3)
+			(xy 119.38 146.05) (xy 119.38 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8095e90-b4b8-4c2e-acba-5af36f97c1a5")
+	)
+	(wire
+		(pts
+			(xy 73.66 114.3) (xy 96.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7331bf0-a0d9-43f1-8a45-f94fe81446a6")
+	)
+	(wire
+		(pts
+			(xy 119.38 69.85) (xy 119.38 76.2)
 		)
 		(stroke
 			(width 0)
@@ -642,18 +984,58 @@
 		)
 		(uuid "bab8f76a-1e3e-4f0c-ac29-fe7a0f2f094e")
 	)
+	(wire
+		(pts
+			(xy 66.04 102.87) (xy 68.58 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beb71a33-79d6-47f6-ac8d-ef46aaad6f49")
+	)
+	(wire
+		(pts
+			(xy 83.82 146.05) (xy 83.82 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbebd60d-725f-42d7-902a-34b20311dc43")
+	)
+	(wire
+		(pts
+			(xy 96.52 152.4) (xy 119.38 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dde85aa1-bb54-4878-8b22-94c432f8a02a")
+	)
+	(wire
+		(pts
+			(xy 60.96 114.3) (xy 73.66 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc095a3f-8677-476c-8874-bf621291fefe")
+	)
 	(symbol
 		(lib_id "RF_Filter:B3715")
-		(at 140.97 102.87 0)
+		(at 78.74 102.87 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "308674fe-ec43-473f-98ac-cafd6c5f1459")
-		(property "Reference" "X1"
-			(at 140.97 91.44 0)
+		(uuid "2a6d7701-a671-40fb-acda-170488d8d6dc")
+		(property "Reference" "X2"
+			(at 78.74 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -661,7 +1043,7 @@
 			)
 		)
 		(property "Value" "HDF868.3A1-S6"
-			(at 140.97 93.98 0)
+			(at 78.74 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -669,7 +1051,7 @@
 			)
 		)
 		(property "Footprint" "Filter:Filter_SAW_Epcos_DCC6C_3x3mm"
-			(at 140.97 102.87 0)
+			(at 78.74 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -678,7 +1060,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.rfmw.com/datasheets/shoulder/hdf868.3a1-s6.pdf?srsltid=AfmBOory8lJ1opBbKsdxcZJ2b_Xc3r0kcklDsg2ji4_pvAeu45kounVG"
-			(at 140.97 102.87 0)
+			(at 78.74 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -687,7 +1069,87 @@
 			)
 		)
 		(property "Description" "Bandpass Filter, 869MHz, SAW filter 6-pin"
-			(at 140.97 102.87 0)
+			(at 78.74 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "cf186aa0-fd32-420b-8888-2d5f8b290366")
+		)
+		(pin "2"
+			(uuid "f2461b14-f0c5-4047-9dc2-4a6cda792859")
+		)
+		(pin "4"
+			(uuid "96532a9d-00af-4416-9727-5b95a9d2255b")
+		)
+		(pin "3"
+			(uuid "80f29d69-b16f-4844-819c-d13f354ee1e4")
+		)
+		(pin "1"
+			(uuid "1cbe2230-4cb4-4905-b7fc-41c4f2f3660b")
+		)
+		(pin "6"
+			(uuid "14398018-5e1f-45a3-8009-055a5e7da71d")
+		)
+		(instances
+			(project "Inline-868-filter"
+				(path "/b31d6c43-d7e1-48f2-8f5c-0961567a257f"
+					(reference "X2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RF_Filter:B3715")
+		(at 101.6 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "308674fe-ec43-473f-98ac-cafd6c5f1459")
+		(property "Reference" "X1"
+			(at 101.6 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HDF868.3A1-S6"
+			(at 101.6 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Filter:Filter_SAW_Epcos_DCC6C_3x3mm"
+			(at 101.6 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.rfmw.com/datasheets/shoulder/hdf868.3a1-s6.pdf?srsltid=AfmBOory8lJ1opBbKsdxcZJ2b_Xc3r0kcklDsg2ji4_pvAeu45kounVG"
+			(at 101.6 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Bandpass Filter, 869MHz, SAW filter 6-pin"
+			(at 101.6 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -723,34 +1185,33 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 158.75 114.3 0)
+		(lib_id "Quarter-Wave_Stub:QWS-869.432MHz")
+		(at 101.6 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "61b6ddb4-eb4b-4cbd-b8ac-22eea8928288")
-		(property "Reference" "#PWR03"
-			(at 158.75 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 158.75 119.38 0)
+		(uuid "446197a5-a0fe-4320-8e44-a98a07732995")
+		(property "Reference" "X4"
+			(at 101.6 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 158.75 114.3 0)
+		(property "Value" "869.432MHz"
+			(at 101.6 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Quater-Wave_Stub:Quater-Wave Stub at 869.432MHz"
+			(at 101.6 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -759,7 +1220,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 114.3 0)
+			(at 101.6 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -767,22 +1228,32 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 158.75 114.3 0)
+		(property "Description" "Quater-Wave Stub at 869.432MHz"
+			(at 101.6 148.336 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 				(hide yes)
 			)
+		)
+		(pin "3"
+			(uuid "a2840379-418c-481e-b310-ff8e24fe6cf8")
 		)
 		(pin "1"
-			(uuid "002eb4d3-1e0f-45ad-baf4-7778bcfd02c1")
+			(uuid "1082179a-35d9-4ca4-8410-c3b8628db429")
+		)
+		(pin "2"
+			(uuid "369024d7-ece5-44a1-947b-effda5cd805b")
+		)
+		(pin "4"
+			(uuid "7e48f49b-ec86-4234-a23b-e105a96ad35d")
 		)
 		(instances
 			(project "Inline-868-filter"
 				(path "/b31d6c43-d7e1-48f2-8f5c-0961567a257f"
-					(reference "#PWR03")
+					(reference "X4")
 					(unit 1)
 				)
 			)
@@ -790,7 +1261,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 123.19 102.87 0)
+		(at 83.82 64.77 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -799,7 +1270,7 @@
 		(dnp no)
 		(uuid "776838f4-0086-4639-9469-79044b2801c7")
 		(property "Reference" "J1"
-			(at 119.38 101.8931 0)
+			(at 80.01 63.7931 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -808,7 +1279,7 @@
 			)
 		)
 		(property "Value" "u.fl"
-			(at 119.38 104.4331 0)
+			(at 80.01 66.3331 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -817,7 +1288,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
-			(at 123.19 102.87 0)
+			(at 83.82 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -826,7 +1297,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 123.19 102.87 0)
+			(at 83.82 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -835,7 +1306,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 123.19 102.87 0)
+			(at 83.82 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -859,8 +1330,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Quarter-Wave_Stub:QWS-869.432MHz")
+		(at 101.6 102.87 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d4f87e0-e718-47e5-9b39-a9175ce53b50")
+		(property "Reference" "X3"
+			(at 101.6 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "869.432MHz"
+			(at 101.6 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Quater-Wave_Stub:Quater-Wave Stub at 869.432MHz"
+			(at 101.6 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Quater-Wave Stub at 869.432MHz"
+			(at 101.6 110.236 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "7fca717b-ff43-452c-a879-6120fe22a0a6")
+		)
+		(pin "1"
+			(uuid "1199aba9-c1f4-4f27-8c88-1d1775a93dbe")
+		)
+		(pin "2"
+			(uuid "c2763424-692b-4319-8c5b-ef1f47b57786")
+		)
+		(pin "4"
+			(uuid "98df98c1-937d-48ba-b910-4024755b5a3f")
+		)
+		(instances
+			(project "Inline-868-filter"
+				(path "/b31d6c43-d7e1-48f2-8f5c-0961567a257f"
+					(reference "X3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 158.75 102.87 0)
+		(at 119.38 64.77 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -869,7 +1415,7 @@
 		(fields_autoplaced yes)
 		(uuid "82bca2b7-1aa2-4c6c-971d-46cecb85a939")
 		(property "Reference" "J2"
-			(at 162.56 101.8931 0)
+			(at 123.19 63.7931 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -878,7 +1424,7 @@
 			)
 		)
 		(property "Value" "SMA"
-			(at 162.56 104.4331 0)
+			(at 123.19 66.3331 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -887,7 +1433,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132291_Vertical"
-			(at 158.75 102.87 0)
+			(at 119.38 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -896,7 +1442,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 158.75 102.87 0)
+			(at 119.38 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -905,7 +1451,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 158.75 102.87 0)
+			(at 119.38 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -929,17 +1475,35 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 135.89 114.3 0)
+		(lib_id "Connector:Conn_Coaxial")
+		(at 119.38 102.87 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8621672a-9b49-4c47-89a4-536d2cd9ec0e")
-		(property "Reference" "#PWR01"
-			(at 135.89 120.65 0)
+		(uuid "88164601-f61c-4757-8288-3720932c1ce7")
+		(property "Reference" "J4"
+			(at 123.19 101.8931 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMA"
+			(at 123.19 104.4331 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132291_Vertical"
+			(at 119.38 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -947,16 +1511,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 135.89 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 135.89 114.3 0)
+		(property "Datasheet" "~"
+			(at 119.38 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -964,8 +1520,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 135.89 114.3 0)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 119.38 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -973,39 +1529,191 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(pin "2"
+			(uuid "e9aba259-e397-4662-81ab-79b09f7f2fc1")
 		)
 		(pin "1"
-			(uuid "2376e137-5562-4af4-989d-cdc34ebd4330")
+			(uuid "37b90c43-6b51-40cb-b455-6309a42b4b4f")
 		)
 		(instances
 			(project "Inline-868-filter"
 				(path "/b31d6c43-d7e1-48f2-8f5c-0961567a257f"
-					(reference "#PWR01")
+					(reference "J4")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 123.19 114.3 0)
+		(lib_id "Connector:Conn_Coaxial")
+		(at 60.96 102.87 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bede516b-7404-40a0-bdf9-39694d2a9c36")
+		(property "Reference" "J3"
+			(at 57.15 101.8931 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "u.fl"
+			(at 57.15 104.4331 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 60.96 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 60.96 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cbb65552-77c1-4fb1-a922-dbddcd223c2f")
+		)
+		(pin "1"
+			(uuid "cd934f85-bd5e-4857-b5e0-268636479fe7")
+		)
+		(instances
+			(project "Inline-868-filter"
+				(path "/b31d6c43-d7e1-48f2-8f5c-0961567a257f"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 83.82 140.97 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d5fa97f0-1d11-4d7b-a44a-5096d8b05b22")
+		(property "Reference" "J5"
+			(at 80.01 139.9931 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "u.fl"
+			(at 80.01 142.5331 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical"
+			(at 83.82 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 83.82 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 83.82 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d0f79921-f691-4ce0-9a2d-65af56799d3d")
+		)
+		(pin "1"
+			(uuid "3a756a84-7167-4924-b464-6b963e8b3373")
+		)
+		(instances
+			(project "Inline-868-filter"
+				(path "/b31d6c43-d7e1-48f2-8f5c-0961567a257f"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 119.38 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e0f9aadf-45ea-49c6-91ab-17c4afd0dfea")
-		(property "Reference" "#PWR02"
-			(at 123.19 120.65 0)
+		(uuid "ff8a7fb9-9051-4eb1-8ac0-19eb57d8e11e")
+		(property "Reference" "J6"
+			(at 123.19 139.9931 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SMA"
+			(at 123.19 142.5331 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Coaxial:SMA_Amphenol_132291_Vertical"
+			(at 119.38 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1013,16 +1721,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 123.19 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 123.19 114.3 0)
+		(property "Datasheet" "~"
+			(at 119.38 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1030,8 +1730,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 123.19 114.3 0)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 119.38 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1039,22 +1739,16 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 123.19 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(pin "2"
+			(uuid "ae6dfe70-47a0-444a-a18f-419a23f7b2df")
 		)
 		(pin "1"
-			(uuid "b569c4a7-cb62-4789-80c2-5a72c04758c6")
+			(uuid "e17f1405-74cb-458c-aad5-396fb46a27a6")
 		)
 		(instances
 			(project "Inline-868-filter"
 				(path "/b31d6c43-d7e1-48f2-8f5c-0961567a257f"
-					(reference "#PWR02")
+					(reference "J6")
 					(unit 1)
 				)
 			)

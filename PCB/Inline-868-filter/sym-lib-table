@@ -1,3 +1,4 @@
 (sym_lib_table
   (version 7)
+  (lib (name "Quarter-Wave_Stub")(type "KiCad")(uri "${KIPRJMOD}/Libs/Quarter-Wave_Stub.kicad_sym")(options "")(descr ""))
 )
